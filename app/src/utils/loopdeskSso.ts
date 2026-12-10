@@ -25,7 +25,7 @@ export async function consumeLoopdeskSso(): Promise<string | null> {
 }
 
 /** Where Loopdesk AI lives. Set EXPO_PUBLIC_LOOPDESK_HUB_URL per server. */
-export const LOOPDESK_HUB_URL = (process.env.EXPO_PUBLIC_LOOPDESK_HUB_URL || 'https://app.loopdeskai.wayneesolutions.com').replace(/\/$/, '');
+export const LOOPDESK_HUB_URL = (process.env.EXPO_PUBLIC_LOOPDESK_HUB_URL || 'https://portal.loopdeskai.com').replace(/\/$/, '');
 
 const FLAG = 'loopdesk_session';
 
